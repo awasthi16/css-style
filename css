@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Single Page</title>
+  <style>
+   
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: lightblue;
+      color: #333;
+      text-align: center;
+    }
+
+    header, footer {
+      background-color: #222;
+      color: white;
+      padding: 15px;
+    }
+
+    main {
+      padding: 20px;
+    }
+
+    h1 {
+      font-size: 32px;
+    }
+
+    p {
+      font-size: 18px;
+    }
+
+    @media (max-width: 768px) {
+      body {
+        background-color: lightgreen;
+      }
+
+      h1 {
+        font-size: 24px;
+      }
+
+      p {
+        font-size: 16px;
+      }
+    }
+
+    /* Mobile (up to 480px) */
+    @media (max-width: 680px) {
+      body {
+        background-color: lightcoral;
+      }
+
+      h1 {
+        font-size: 20px;
+      }
+
+      p {
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Responsive Website</h1>
+  </header>
+
+  <main>
+    <section>
+      <h2>Welcome</h2>
+      <p>This single-page website changes style based on your screen size.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 My Website</p>
+  </footer>
+</body>
+</html>
